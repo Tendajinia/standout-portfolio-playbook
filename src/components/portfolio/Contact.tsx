@@ -60,11 +60,11 @@ export function Contact() {
               stakeholders will actually adopt — I would love to hear about it.
             </p>
 
-            <ul className="mt-10 space-y-4 text-base">
+            <ul className="mt-10 space-y-2 text-base">
               <li>
                 <a
                   href={`mailto:${profile.email}`}
-                  className="inline-flex items-center gap-3 hover:text-clay"
+                  className="inline-flex min-h-11 items-center gap-3 py-1 hover:text-clay"
                 >
                   <Mail className="size-5 text-clay" aria-hidden="true" />
                   {profile.email}
@@ -73,7 +73,7 @@ export function Contact() {
               <li>
                 <a
                   href={`tel:${profile.phone.replace(/\s/g, "")}`}
-                  className="inline-flex items-center gap-3 hover:text-clay"
+                  className="inline-flex min-h-11 items-center gap-3 py-1 hover:text-clay"
                 >
                   <Phone className="size-5 text-clay" aria-hidden="true" />
                   {profile.phone}
@@ -84,7 +84,7 @@ export function Contact() {
                   href={profile.linkedin}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-3 hover:text-clay"
+                  className="inline-flex min-h-11 items-center gap-3 py-1 hover:text-clay"
                 >
                   <Linkedin className="size-5 text-clay" aria-hidden="true" />
                   linkedin.com/in/deepshikhashah
@@ -117,7 +117,7 @@ export function Contact() {
               ) : null}
               <div className="space-y-2">
                 <Label htmlFor="name">Your name</Label>
-                <Input id="name" name="name" required maxLength={120} placeholder="Jane Doe" />
+                <Input id="name" name="name" required maxLength={120} placeholder="Jane Doe" className="h-11" />
               </div>
               <div className="space-y-2">
                 <Label htmlFor="email">Email</Label>
@@ -127,6 +127,7 @@ export function Contact() {
                   type="email"
                   required
                   placeholder="jane@company.com"
+                  className="h-11"
                 />
               </div>
               <div className="space-y-2">
@@ -141,7 +142,7 @@ export function Contact() {
                   placeholder="A little about the role, project, or idea…"
                 />
               </div>
-              <Button type="submit" disabled={pending} className="w-full gap-2">
+              <Button type="submit" disabled={pending} className="h-11 w-full gap-2">
                 <Send className="size-4" aria-hidden="true" />
                 {pending ? "Sending…" : "Send message"}
               </Button>
