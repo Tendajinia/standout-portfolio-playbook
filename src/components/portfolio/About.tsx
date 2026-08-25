@@ -2,12 +2,15 @@ import { aboutParagraphs, focusAreas } from "@/data/portfolio";
 
 export function About() {
   return (
-    <section id="about" className="border-b border-border">
+    <section id="about" aria-labelledby="about-heading" className="border-b border-border">
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
         <div className="grid gap-14 lg:grid-cols-[0.75fr_1.25fr]">
           <div>
             <p className="eyebrow">About</p>
-            <h2 className="mt-4 font-display text-4xl font-extrabold leading-[1.05] sm:text-5xl">
+            <h2
+              id="about-heading"
+              className="mt-4 font-display text-4xl font-extrabold leading-[1.05] sm:text-5xl"
+            >
               Politics, computing, and a habit of shipping.
             </h2>
           </div>
