@@ -97,7 +97,7 @@
   --secondary: var(--sand);
   --secondary-foreground: var(--ink);
   --muted: var(--sand);
-  --muted-foreground: oklch(0.5544 0.0407 257.42);
+  --muted-foreground: oklch(0.5100 0.0407 257.42);
   --accent: var(--clay);
   --accent-foreground: var(--clay-foreground);
   --destructive: oklch(0.55 0.2 27);
