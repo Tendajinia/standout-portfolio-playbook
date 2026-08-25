@@ -13,6 +13,7 @@ import resumeAsset from "@/assets/resume.pdf.asset.json";
 export function Contact() {
   const submit = useServerFn(submitContactMessage);
   const [pending, setPending] = useState(false);
+  const [sent, setSent] = useState(false);
 
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -29,6 +30,7 @@ export function Contact() {
         },
       });
       toast.success("Message sent — I'll be in touch soon.");
+      setSent(true);
       form.reset();
     } catch (error) {
       const message =
