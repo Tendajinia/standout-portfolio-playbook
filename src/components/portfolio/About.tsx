@@ -15,7 +15,6 @@ export function About() {
             </h2>
           </div>
 
-
           <div className="space-y-6 text-lg leading-relaxed text-muted-foreground">
             {aboutParagraphs.map((paragraph) => (
               <p key={paragraph.slice(0, 32)}>{paragraph}</p>
@@ -23,7 +22,7 @@ export function About() {
           </div>
         </div>
 
-        <ul className="mt-16 grid gap-px overflow-hidden rounded-lg border border-border bg-border sm:grid-cols-2">
+        <ul className="mt-14 grid gap-px overflow-hidden rounded-lg border border-border bg-border sm:grid-cols-2">
           {focusAreas.map((area) => (
             <li key={area.title} className="bg-background p-7">
               <h3 className="font-display text-xl font-bold">{area.title}</h3>

@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useServerFn } from "@tanstack/react-start";
-import { Download, Linkedin, Mail, Phone, Send } from "lucide-react";
+import { Download, Linkedin, Mail, Phone, Send, Twitter } from "lucide-react";
 import { Spinner } from "@/components/portfolio/Loading";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
@@ -91,6 +91,17 @@ export function Contact() {
                   linkedin.com/in/deepshikhashah
                 </a>
               </li>
+              <li>
+                <a
+                  href={profile.x}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex min-h-11 items-center gap-3 py-1 hover:text-clay"
+                >
+                  <Twitter className="size-5 text-clay" aria-hidden="true" />
+                  x.com/onchainlayla
+                </a>
+              </li>
             </ul>
 
             <a
@@ -99,7 +110,7 @@ export function Contact() {
               className="mt-10 inline-flex items-center gap-2 rounded-full border border-foreground px-6 py-3 text-sm font-semibold transition-colors hover:bg-foreground hover:text-background"
             >
               <Download className="size-4" aria-hidden="true" />
-              Download my resume (PDF)
+              Download resume (PDF)
             </a>
           </div>
 
@@ -107,7 +118,10 @@ export function Contact() {
             onSubmit={handleSubmit}
             className="rounded-xl border border-border bg-card p-7 shadow-sm"
           >
-            <div className="space-y-5">
+           <div className="space-y-5">
+              <p className="text-sm leading-relaxed text-muted-foreground">
+                Send me a note and I usually reply within a couple of business days.
+              </p>
               {sent ? (
                 <div
                   role="status"
@@ -154,6 +168,10 @@ export function Contact() {
               </Button>
               <p role="status" aria-live="polite" className="min-h-5 text-xs text-muted-foreground">
                 {pending ? "Sending your message…" : ""}
+              </p>
+              <p className="text-xs leading-relaxed text-muted-foreground">
+                Your details are stored securely so I can reply, and are never shared or used for
+                marketing.
               </p>
             </div>
           </form>

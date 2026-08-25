@@ -15,6 +15,7 @@ const links = [
 export function SiteNav() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const [active, setActive] = useState<string | null>(null);
   const toggleRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
@@ -22,6 +23,25 @@ export function SiteNav() {
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  useEffect(() => {
+    const sections = links
+      .map((link) => document.querySelector<HTMLElement>(link.href))
+      .filter((el): el is HTMLElement => Boolean(el));
+    if (sections.length === 0) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
+        if (visible) setActive(`#${visible.target.id}`);
+      },
+      { rootMargin: "-45% 0px -50% 0px", threshold: 0 },
+    );
+    sections.forEach((section) => observer.observe(section));
+    return () => observer.disconnect();
   }, []);
 
   useEffect(() => {
@@ -81,7 +101,12 @@ export function SiteNav() {
               <a
                 href={link.href}
                 onClick={(e) => handleAnchor(e, link.href)}
-                className="text-muted-foreground transition-colors hover:text-foreground"
+                aria-current={active === link.href ? "true" : undefined}
+                className={`transition-colors hover:text-foreground ${
+                  active === link.href
+                    ? "text-foreground underline decoration-clay decoration-2 underline-offset-8"
+                    : "text-muted-foreground"
+                }`}
               >
                 {link.label}
               </a>
@@ -123,7 +148,10 @@ export function SiteNav() {
               <a
                 href={link.href}
                 onClick={(e) => handleAnchor(e, link.href)}
-                className="flex min-h-11 items-center py-3 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
+                aria-current={active === link.href ? "true" : undefined}
+                className={`flex min-h-11 items-center py-3 text-sm font-medium transition-colors hover:text-foreground ${
+                  active === link.href ? "text-clay" : "text-muted-foreground"
+                }`}
               >
                 {link.label}
               </a>

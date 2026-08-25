@@ -5,6 +5,7 @@ export const profile = {
   email: "deepshikha.kenya@gmail.com",
   phone: "+977 974 746 1891",
   linkedin: "https://www.linkedin.com/in/deepshikhashah/",
+  x: "https://x.com/onchainlayla",
   tagline:
     "I turn data, digital systems, and community into measurable public impact.",
   intro:
@@ -14,7 +15,7 @@ export const profile = {
 export const stats = [
   { value: "4", label: "Countries worked in" },
   { value: "97", label: "NGOs in national study" },
-  { value: "30%", label: "Web traffic lift at UNRCO" },
+  { value: "5→30%", label: "Web traffic from social, UN RCO" },
   { value: "35+", label: "Professional certifications" },
 ];
 

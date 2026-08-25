@@ -10,9 +10,7 @@ export function Testimonials() {
     >
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
         <div className="max-w-2xl">
-          <p className="font-sans text-xs font-semibold uppercase tracking-[0.18em] text-clay-bright">
-            Testimonials
-          </p>
+          <p className="eyebrow text-clay-bright">Testimonials</p>
           <h2
             id="testimonials-heading"
             className="mt-4 font-display text-4xl font-extrabold leading-[1.05] sm:text-5xl"
