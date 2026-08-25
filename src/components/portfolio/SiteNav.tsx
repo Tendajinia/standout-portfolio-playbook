@@ -101,7 +101,12 @@ export function SiteNav() {
               <a
                 href={link.href}
                 onClick={(e) => handleAnchor(e, link.href)}
-                className="text-muted-foreground transition-colors hover:text-foreground"
+                aria-current={active === link.href ? "true" : undefined}
+                className={`transition-colors hover:text-foreground ${
+                  active === link.href
+                    ? "text-foreground underline decoration-clay decoration-2 underline-offset-8"
+                    : "text-muted-foreground"
+                }`}
               >
                 {link.label}
               </a>
