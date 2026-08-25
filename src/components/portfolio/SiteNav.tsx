@@ -47,7 +47,7 @@ export function SiteNav() {
         <a
           href="#top"
           onClick={(e) => handleAnchor(e, "#top")}
-          className="truncate font-display text-lg font-extrabold tracking-tight"
+          className="inline-flex min-h-11 items-center truncate font-display text-lg font-extrabold tracking-tight"
         >
           Deepshikha<span className="text-clay">.</span>
         </a>
@@ -81,7 +81,7 @@ export function SiteNav() {
             aria-expanded={open}
             aria-controls="mobile-menu"
             onClick={() => setOpen((v) => !v)}
-            className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-border text-foreground transition-colors hover:bg-accent hover:text-accent-foreground md:hidden"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-border text-foreground transition-colors hover:bg-accent hover:text-accent-foreground md:hidden"
           >
             {open ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
           </button>
@@ -99,7 +99,7 @@ export function SiteNav() {
               <a
                 href={link.href}
                 onClick={(e) => handleAnchor(e, link.href)}
-                className="block py-3 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
+                className="flex min-h-11 items-center py-3 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
               >
                 {link.label}
               </a>
@@ -109,7 +109,7 @@ export function SiteNav() {
             <a
               href={resumeAsset.url}
               download="Deepshikha-Shah-Resume.pdf"
-              className="inline-block rounded-full border border-primary bg-primary px-4 py-2 text-xs font-semibold uppercase tracking-widest text-primary-foreground transition-colors hover:bg-clay hover:border-clay hover:text-clay-foreground"
+              className="inline-flex min-h-11 items-center rounded-full border border-primary bg-primary px-5 py-3 text-xs font-semibold uppercase tracking-widest text-primary-foreground transition-colors hover:bg-clay hover:border-clay hover:text-clay-foreground"
             >
               Resume
             </a>
