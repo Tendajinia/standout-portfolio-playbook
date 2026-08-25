@@ -36,6 +36,14 @@ export function Hero() {
               >
                 Start a conversation
               </a>
+              <a
+                href={resumeAsset.url}
+                download={resumeAsset.original_filename}
+                className="inline-flex items-center gap-2 rounded-full border border-foreground px-6 py-3 text-sm font-semibold transition-colors hover:bg-foreground hover:text-background"
+              >
+                <Download className="size-4" aria-hidden="true" />
+                Download resume (PDF)
+              </a>
             </div>
             <p className="flex items-center gap-2 text-sm text-muted-foreground">
               <MapPin className="size-4 text-clay" aria-hidden="true" />
