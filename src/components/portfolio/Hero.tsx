@@ -5,7 +5,7 @@ import resumeAsset from "@/assets/resume.pdf.asset.json";
 export function Hero() {
   return (
     <section id="top" className="paper-grain border-b border-border">
-      <div className="relative z-10 mx-auto max-w-6xl px-5 pb-20 pt-16 sm:px-8 sm:pt-24">
+      <div className="relative z-10 mx-auto max-w-6xl px-5 pb-20 pt-16 sm:px-8 sm:pb-28 sm:pt-24">
         <p className="eyebrow reveal">{profile.role}</p>
 
         <h1 className="reveal mt-6 font-display text-[clamp(2.75rem,9vw,7rem)] font-extrabold leading-[0.92]">
