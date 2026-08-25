@@ -32,7 +32,21 @@ Feature 4-6 concrete deliverables and initiatives from the resume:
 5. **UNDP Kenya Digital & AI Skilling Campaign** — Advocate for the Africa Centre of Competence for Digital and AI Skilling; content creation, analytics, and webinar participation.
 6. **UNRCO Communications & Data Management** — Social media campaigns that increased web traffic, project management tool improvements, and data system revamps.
 
+### 4. Testimonials (new — placed directly below Projects)
+Three testimonial cards drawn verbatim from the uploaded letters of recommendation. The hero section stays exactly as-is.
+
+All five uploaded letters are authored by the same person: **Qhubekani (Que) Mpala, Senior Manager, Digital Health Systems, Clinton Health Access Initiative – Eswatini**. So the three quotes will be three distinct, non-overlapping excerpts from his letters, each tied to a different dimension of impact, with one shared attribution line:
+
+1. **Bridging institutions** — "She served as a dynamic liaison between the Ministry of Health of Eswatini, CHAI Eswatini and the Africa Centre of Competence for Digital and AI Skilling based in Kenya. Her efforts have been instrumental in connecting our national teams to regionally significant opportunities in digital transformation and capacity building."
+2. **Strategy meets execution** — "What stands out most about Deepshikha is her strategic curiosity paired with executional excellence... proactive, reliable, and insightful — translating high-level goals into actionable steps, and ensuring alignment."
+3. **Data fluency and systems thinking** — "Deepshikha brings a rare combination of data fluency, stakeholder engagement, and systems thinking... highly organized, analytically sharp, and passionate about building impact-driven, evidence-based programs."
+
+Each card shows the quote, the attribution (name, title, organisation), and a short impact label. Layout matches the bold personal-brand direction: large pull-quote typography, generous spacing, subtle entrance animation on scroll.
+
+Note: because all three quotes come from one referee, we can later swap two of them for Zandile Simelane (UN) or Jeremias Mendes (IOM) once their written recommendations are available.
+
 Each project card includes: title, short description, skills/tags used, and a key outcome or metric where available.
+
 
 ### 4. Skills & Certifications
 - A compact section listing core skills (R, SQL, Solidity, Tableau, DHIS2, data analytics, communications, procurement, etc.).
