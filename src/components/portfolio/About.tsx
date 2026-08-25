@@ -1,4 +1,5 @@
 import { aboutParagraphs, focusAreas } from "@/data/portfolio";
+import portraitAsset from "@/assets/deepshikha-shah.png.asset.json";
 
 export function About() {
   return (
@@ -13,7 +14,17 @@ export function About() {
             >
               Politics, computing, and a habit of shipping.
             </h2>
+            <img
+              src={portraitAsset.url}
+              alt="Portrait of Deepshikha Shah, data scientist and founder, seated outdoors under a yellow umbrella"
+              width={696}
+              height={803}
+              loading="lazy"
+              decoding="async"
+              className="mt-8 w-full max-w-sm rounded-lg border border-border object-cover"
+            />
           </div>
+
 
           <div className="space-y-6 text-lg leading-relaxed text-muted-foreground">
             {aboutParagraphs.map((paragraph) => (
