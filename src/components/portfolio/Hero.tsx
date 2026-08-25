@@ -13,7 +13,7 @@ export function Hero() {
           <span className="text-clay">Shah</span>
         </h1>
 
-        <div className="mt-10 grid gap-10 lg:grid-cols-[1.15fr_1fr] lg:items-end">
+        <div className="mt-10 grid gap-10 lg:grid-cols-[1.15fr_1fr] lg:items-start">
           <p className="reveal max-w-2xl text-balance text-xl leading-relaxed sm:text-2xl">
             {profile.tagline}
           </p>
