@@ -15,7 +15,7 @@ export const profile = {
 export const stats = [
   { value: "4", label: "Countries worked in" },
   { value: "97", label: "NGOs in national study" },
-  { value: "30%", label: "Web traffic lift at UNRCO" },
+  { value: "5→30%", label: "Web traffic from social, UN RCO" },
   { value: "35+", label: "Professional certifications" },
 ];
 
