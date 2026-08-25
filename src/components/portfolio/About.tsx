@@ -1,5 +1,4 @@
 import { aboutParagraphs, focusAreas } from "@/data/portfolio";
-import portraitAsset from "@/assets/deepshikha-shah.png.asset.json";
 
 export function About() {
   return (
