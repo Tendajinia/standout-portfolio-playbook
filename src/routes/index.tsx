@@ -53,9 +53,9 @@ export const Route = createFileRoute("/")({
 
 function PortfolioPage() {
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-dvh bg-background text-foreground">
       <SiteNav />
-      <main>
+      <main id="main-content">
         <Hero />
         <About />
         <Projects />
