@@ -37,7 +37,10 @@ export const Route = createFileRoute("/")({
           description,
           email: "mailto:deepshikha.kenya@gmail.com",
           address: { "@type": "PostalAddress", addressLocality: "Lalitpur", addressCountry: "NP" },
-          sameAs: ["https://www.linkedin.com/in/deepshikhashah/"],
+          sameAs: [
+            "https://www.linkedin.com/in/deepshikhashah/",
+            "https://x.com/onchainlayla",
+          ],
           url: "/",
         }),
       },
