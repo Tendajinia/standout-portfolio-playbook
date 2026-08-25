@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useServerFn } from "@tanstack/react-start";
-import { Download, Linkedin, Mail, Phone, Send } from "lucide-react";
+import { Download, Linkedin, Mail, Phone, Send, Twitter } from "lucide-react";
 import { Spinner } from "@/components/portfolio/Loading";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
