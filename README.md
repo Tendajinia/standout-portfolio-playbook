@@ -1,14 +1,18 @@
-# Welcome to your Lovable project
+# Your Career Blueprint
+
+Create a project plan for a portfolio based on my resume for me. Aim it at recruiters and potential clients. Use a warm and confident tone. Include an About section, projects section, and contact section.
 
 This project was built with [Lovable](https://lovable.dev).
 
+**Live app**: https://standout-portfolio-playbook.lovable.app
+
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/e5a528f2-f3e7-486d-8999-c778856e9b8f).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +24,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
