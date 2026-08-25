@@ -29,9 +29,9 @@ export function Testimonials() {
               className="flex flex-col rounded-xl border border-cream/15 bg-cream/5 p-7"
             >
               <Quote className="size-7 text-clay" aria-hidden="true" />
-              <p className="mt-5 text-xs font-semibold uppercase tracking-widest text-clay">
+              <h3 className="mt-5 text-xs font-semibold uppercase tracking-widest text-clay">
                 {testimonial.impact}
-              </p>
+              </h3>
               <blockquote className="mt-4 flex-1 text-base leading-relaxed text-cream/85">
                 {testimonial.quote}
               </blockquote>
