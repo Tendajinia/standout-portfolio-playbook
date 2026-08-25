@@ -10,7 +10,9 @@ export function Testimonials() {
     >
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
         <div className="max-w-2xl">
-          <p className="eyebrow">Testimonials</p>
+          <p className="font-sans text-xs font-semibold uppercase tracking-[0.18em] text-clay-bright">
+            Testimonials
+          </p>
           <h2
             id="testimonials-heading"
             className="mt-4 font-display text-4xl font-extrabold leading-[1.05] sm:text-5xl"
@@ -28,8 +30,8 @@ export function Testimonials() {
               key={testimonial.name}
               className="flex flex-col rounded-xl border border-cream/15 bg-cream/5 p-7"
             >
-              <Quote className="size-7 text-clay" aria-hidden="true" />
-              <h3 className="mt-5 text-xs font-semibold uppercase tracking-widest text-clay">
+              <Quote className="size-7 text-clay-bright" aria-hidden="true" />
+              <h3 className="mt-5 text-xs font-semibold uppercase tracking-widest text-clay-bright">
                 {testimonial.impact}
               </h3>
               <blockquote className="mt-4 flex-1 text-base leading-relaxed text-cream/85">
