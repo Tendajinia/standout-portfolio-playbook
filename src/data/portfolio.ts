@@ -5,6 +5,7 @@ export const profile = {
   email: "deepshikha.kenya@gmail.com",
   phone: "+977 974 746 1891",
   linkedin: "https://www.linkedin.com/in/deepshikhashah/",
+  x: "https://x.com/onchainlayla",
   tagline:
     "I turn data, digital systems, and community into measurable public impact.",
   intro:
