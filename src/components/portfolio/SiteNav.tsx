@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { profile } from "@/data/portfolio";
 import resumeAsset from "@/assets/resume.pdf.asset.json";
+import { ThemeToggle } from "./ThemeToggle";
 
 const links = [
   { href: "#about", label: "About" },
@@ -47,13 +48,16 @@ export function SiteNav() {
           ))}
         </ul>
 
-        <a
-          href={resumeAsset.url}
-          download="Deepshikha-Shah-Resume.pdf"
-          className="rounded-full border border-ink bg-ink px-4 py-2 text-xs font-semibold uppercase tracking-widest text-cream transition-colors hover:bg-clay hover:border-clay"
-        >
-          Resume
-        </a>
+        <div className="flex items-center gap-3">
+          <ThemeToggle />
+          <a
+            href={resumeAsset.url}
+            download="Deepshikha-Shah-Resume.pdf"
+            className="rounded-full border border-primary bg-primary px-4 py-2 text-xs font-semibold uppercase tracking-widest text-primary-foreground transition-colors hover:bg-clay hover:border-clay hover:text-clay-foreground"
+          >
+            Resume
+          </a>
+        </div>
       </nav>
       <span className="sr-only">{profile.name}</span>
     </header>
