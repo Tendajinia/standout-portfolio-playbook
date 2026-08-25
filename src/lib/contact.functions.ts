@@ -12,15 +12,30 @@ export const submitContactMessage = createServerFn({ method: "POST" })
   .handler(async ({ data }) => {
     const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
 
-    const { error } = await supabaseAdmin.from("contact_leads").insert({
-      name: data.name,
-      email: data.email,
-      message: data.message,
-    });
+    const { data: lead, error } = await supabaseAdmin
+      .from("contact_leads")
+      .insert({
+        name: data.name,
+        email: data.email,
+        message: data.message,
+      })
+      .select("id, name, email, message, created_at")
+      .single();
 
-    if (error) {
-      console.error("[portfolio:contact] failed to save lead", error.message);
+    if (error || !lead) {
+      console.error("[portfolio:contact] failed to save lead", error?.message);
       throw new Error("Could not save your message");
+    }
+
+    // Notification is best-effort: never fail the visitor's submission because of it.
+    try {
+      const { sendLeadNotification, recordNotificationOutcome } = await import(
+        "./lead-notify.server"
+      );
+      const outcome = await sendLeadNotification(lead);
+      await recordNotificationOutcome(lead.id, outcome);
+    } catch (notifyError) {
+      console.error("[portfolio:contact] notification step failed", notifyError);
     }
 
     return { ok: true as const };
