@@ -148,7 +148,10 @@ export function SiteNav() {
               <a
                 href={link.href}
                 onClick={(e) => handleAnchor(e, link.href)}
-                className="flex min-h-11 items-center py-3 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
+                aria-current={active === link.href ? "true" : undefined}
+                className={`flex min-h-11 items-center py-3 text-sm font-medium transition-colors hover:text-foreground ${
+                  active === link.href ? "text-clay" : "text-muted-foreground"
+                }`}
               >
                 {link.label}
               </a>
