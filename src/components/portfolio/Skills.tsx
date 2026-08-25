@@ -2,11 +2,14 @@ import { credentials, skillGroups } from "@/data/portfolio";
 
 export function Skills() {
   return (
-    <section id="skills" className="border-b border-border">
+    <section id="skills" aria-labelledby="skills-heading" className="border-b border-border">
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
         <div className="max-w-2xl">
           <p className="eyebrow">Skills &amp; credentials</p>
-          <h2 className="mt-4 font-display text-4xl font-extrabold leading-[1.05] sm:text-5xl">
+          <h2
+            id="skills-heading"
+            className="mt-4 font-display text-4xl font-extrabold leading-[1.05] sm:text-5xl"
+          >
             The toolkit behind the work.
           </h2>
         </div>
