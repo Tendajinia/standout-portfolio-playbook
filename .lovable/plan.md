@@ -33,17 +33,22 @@ Feature 4-6 concrete deliverables and initiatives from the resume:
 6. **UNRCO Communications & Data Management** — Social media campaigns that increased web traffic, project management tool improvements, and data system revamps.
 
 ### 4. Testimonials (new — placed directly below Projects)
-Three testimonial cards drawn verbatim from the uploaded letters of recommendation. The hero section stays exactly as-is.
+Three testimonial cards quoting verbatim from the uploaded letters of recommendation, each from a different supervisor. The hero section stays exactly as-is.
 
-All five uploaded letters are authored by the same person: **Qhubekani (Que) Mpala, Senior Manager, Digital Health Systems, Clinton Health Access Initiative – Eswatini**. So the three quotes will be three distinct, non-overlapping excerpts from his letters, each tied to a different dimension of impact, with one shared attribution line:
+1. **Qhubekani (Que) Mpala** — Senior Manager, Digital Health Systems, Clinton Health Access Initiative, Eswatini
+   Impact label: *Connecting national health systems to regional opportunity*
+   "She served as a dynamic liaison between the Ministry of Health of Eswatini, CHAI Eswatini and the Africa Centre of Competence for Digital and AI Skilling based in Kenya. Her efforts have been instrumental in connecting our national teams to regionally significant opportunities in digital transformation and capacity building... What stands out most is her strategic curiosity paired with executional excellence."
 
-1. **Bridging institutions** — "She served as a dynamic liaison between the Ministry of Health of Eswatini, CHAI Eswatini and the Africa Centre of Competence for Digital and AI Skilling based in Kenya. Her efforts have been instrumental in connecting our national teams to regionally significant opportunities in digital transformation and capacity building."
-2. **Strategy meets execution** — "What stands out most about Deepshikha is her strategic curiosity paired with executional excellence... proactive, reliable, and insightful — translating high-level goals into actionable steps, and ensuring alignment."
-3. **Data fluency and systems thinking** — "Deepshikha brings a rare combination of data fluency, stakeholder engagement, and systems thinking... highly organized, analytically sharp, and passionate about building impact-driven, evidence-based programs."
+2. **Zandile Simelane** — Development Coordination Officer, Data Management and Results, UN Resident Coordinator's Office, Eswatini
+   Impact label: *Data management and reporting at the UN*
+   "She contributed extensively in the UNINFO workshop training for staff... Alongside her dedication to tasks, she also taught herself data visualization skills on Tableau and commenced working towards a Google Data Analytics certificate to understand data management better. Her technical skills were also evinced through her suggestions of better managerial practices, recorded in the internal report of RCO 2.0."
 
-Each card shows the quote, the attribution (name, title, organisation), and a short impact label. Layout matches the bold personal-brand direction: large pull-quote typography, generous spacing, subtle entrance animation on scroll.
+3. **Sibusiso Mngadi** — Head of Programme Communications and Advocacy, UN Resident Coordinator's Office, Eswatini
+   Impact label: *Communications reform and initiative*
+   "Deepshikha has an uncanny ability to figure out how to create value anytime she enters a situation... She suggested and incorporated project management tools at the workplace, such as Gantt Charts, to define and trace the progress of planning, deadlines, and accountability processes... She showed good teamwork, strong dedication to tasks, and an exceptional ability to lead, organize, network, and bring products to market."
 
-Note: because all three quotes come from one referee, we can later swap two of them for Zandile Simelane (UN) or Jeremias Mendes (IOM) once their written recommendations are available.
+Each card shows the quote, the attribution (name, title, organisation), and a short impact label. Layout matches the bold personal-brand direction: large pull-quote typography, generous spacing, subtle entrance animation on scroll. Quotes are lightly trimmed with ellipses for length but never reworded.
+
 
 Each project card includes: title, short description, skills/tags used, and a key outcome or metric where available.
 
