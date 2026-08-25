@@ -55,7 +55,7 @@ function AuthPage() {
   }
 
   return (
-    <main className="flex min-h-screen items-center justify-center px-5 py-16">
+    <main className="flex min-h-dvh items-center justify-center px-5 py-16">
       <div className="w-full max-w-sm rounded-xl border border-border bg-card p-7 shadow-sm">
         <p className="eyebrow">Private</p>
         <h1 className="mt-3 font-display text-3xl font-extrabold leading-tight">
