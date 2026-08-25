@@ -169,6 +169,10 @@ export function Contact() {
               <p role="status" aria-live="polite" className="min-h-5 text-xs text-muted-foreground">
                 {pending ? "Sending your message…" : ""}
               </p>
+              <p className="text-xs leading-relaxed text-muted-foreground">
+                Your details are stored securely so I can reply, and are never shared or used for
+                marketing.
+              </p>
             </div>
           </form>
         </div>
