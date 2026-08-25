@@ -91,6 +91,17 @@ export function Contact() {
                   linkedin.com/in/deepshikhashah
                 </a>
               </li>
+              <li>
+                <a
+                  href={profile.x}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex min-h-11 items-center gap-3 py-1 hover:text-clay"
+                >
+                  <Twitter className="size-5 text-clay" aria-hidden="true" />
+                  x.com/onchainlayla
+                </a>
+              </li>
             </ul>
 
             <a
@@ -99,7 +110,7 @@ export function Contact() {
               className="mt-10 inline-flex items-center gap-2 rounded-full border border-foreground px-6 py-3 text-sm font-semibold transition-colors hover:bg-foreground hover:text-background"
             >
               <Download className="size-4" aria-hidden="true" />
-              Download my resume (PDF)
+              Download resume (PDF)
             </a>
           </div>
 
