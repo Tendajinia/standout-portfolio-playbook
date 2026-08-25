@@ -7,6 +7,7 @@ import { toast } from "sonner";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { Spinner, SkeletonCard } from "@/components/portfolio/Loading";
 import { supabase } from "@/integrations/supabase/client";
 import { listRecentLeads, resendLeadNotification, type LeadRow } from "@/lib/leads.functions";
 
@@ -83,7 +84,7 @@ function AdminPage() {
           </p>
         </div>
         <div className="flex items-center gap-2">
-          <Button variant="outline" size="sm" onClick={() => refetch()} disabled={isRefetching}>
+          <Button variant="outline" size="sm" onClick={() => refetch()} disabled={isRefetching} aria-busy={isRefetching}>
             <RefreshCw className={`size-4 ${isRefetching ? "animate-spin" : ""}`} aria-hidden />
             Refresh
           </Button>
@@ -102,7 +103,17 @@ function AdminPage() {
       </Link>
 
       <div className="mt-10 space-y-4">
-        {isLoading ? <p className="text-muted-foreground">Loading leads…</p> : null}
+        {isLoading ? (
+          <div role="status" aria-live="polite" className="space-y-4">
+            <p className="flex items-center gap-2 text-sm text-muted-foreground">
+              <Spinner className="text-clay" />
+              Loading leads…
+            </p>
+            <SkeletonCard />
+            <SkeletonCard />
+            <SkeletonCard />
+          </div>
+        ) : null}
 
         {isError ? (
           <p className="text-destructive">Could not load leads. Try refreshing.</p>
@@ -172,9 +183,10 @@ function AdminPage() {
                 size="sm"
                 variant="outline"
                 disabled={busyId === lead.id}
+                aria-busy={busyId === lead.id}
                 onClick={() => resendMutation.mutate(lead.id)}
               >
-                <Send className="size-4" aria-hidden />
+                {busyId === lead.id ? <Spinner /> : <Send className="size-4" aria-hidden />}
                 {busyId === lead.id ? "Sending…" : "Resend notification"}
               </Button>
             </div>
