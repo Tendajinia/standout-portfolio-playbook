@@ -9,7 +9,7 @@ import { Contact } from "@/components/portfolio/Contact";
 
 const title = "Deepshikha Shah — Data Scientist, Founder & Digital Strategist";
 const description =
-  "Portfolio of Deepshikha Shah: data science, public health systems, and digital strategy work with the UN, Clinton Health Access Initiative, UNDP Kenya, and WorkWise Eswatini.";
+  "Incoming data scientist and founder working across public health, digital strategy, and emerging tech — dashboards for health ministries, national research studies, UN communications, and blockchain education in Africa.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -19,11 +19,33 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:type", content: "profile" },
+      { property: "og:url", content: "/" },
+      { property: "og:site_name", content: "Deepshikha Shah" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: title },
+      { name: "twitter:description", content: description },
+    ],
+    links: [{ rel: "canonical", href: "/" }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Person",
+          name: "Deepshikha Shah",
+          jobTitle: "Data Scientist, Founder & Digital Strategist",
+          description,
+          email: "mailto:deepshikha.kenya@gmail.com",
+          address: { "@type": "PostalAddress", addressLocality: "Lalitpur", addressCountry: "NP" },
+          sameAs: ["https://www.linkedin.com/in/deepshikhashah/"],
+          url: "/",
+        }),
+      },
     ],
   }),
   component: PortfolioPage,
 });
+
 
 function PortfolioPage() {
   return (
