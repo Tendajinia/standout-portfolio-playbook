@@ -27,6 +27,7 @@
   --color-clay-foreground: var(--clay-foreground);
   --color-olive: var(--olive);
   --color-sand: var(--sand);
+  --color-slate: var(--slate);
 
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
