@@ -118,7 +118,10 @@ export function Contact() {
             onSubmit={handleSubmit}
             className="rounded-xl border border-border bg-card p-7 shadow-sm"
           >
-            <div className="space-y-5">
+           <div className="space-y-5">
+              <p className="text-sm leading-relaxed text-muted-foreground">
+                Send me a note and I usually reply within a couple of business days.
+              </p>
               {sent ? (
                 <div
                   role="status"
