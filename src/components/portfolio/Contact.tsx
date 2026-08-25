@@ -44,12 +44,15 @@ export function Contact() {
   }
 
   return (
-    <section id="contact">
+    <section id="contact" aria-labelledby="contact-heading">
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
         <div className="grid gap-14 lg:grid-cols-[1fr_1fr]">
           <div>
             <p className="eyebrow">Contact</p>
-            <h2 className="mt-4 font-display text-4xl font-extrabold leading-[1.05] sm:text-5xl">
+            <h2
+              id="contact-heading"
+              className="mt-4 font-display text-4xl font-extrabold leading-[1.05] sm:text-5xl"
+            >
               Let&apos;s build something worth measuring.
             </h2>
             <p className="mt-5 max-w-lg text-lg leading-relaxed text-muted-foreground">
