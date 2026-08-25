@@ -63,6 +63,7 @@ function PortfolioPage() {
         <Skills />
         <Contact />
       </main>
+      <SiteFooter />
     </div>
   );
 }
