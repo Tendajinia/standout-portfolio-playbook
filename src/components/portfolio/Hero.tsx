@@ -1,5 +1,6 @@
-import { ArrowDownRight, MapPin } from "lucide-react";
+import { ArrowDownRight, Download, MapPin } from "lucide-react";
 import { profile, stats } from "@/data/portfolio";
+import resumeAsset from "@/assets/resume.pdf.asset.json";
 
 export function Hero() {
   return (
@@ -34,6 +35,14 @@ export function Hero() {
                 className="inline-flex items-center gap-2 rounded-full border border-foreground px-6 py-3 text-sm font-semibold transition-colors hover:bg-foreground hover:text-background"
               >
                 Start a conversation
+              </a>
+              <a
+                href={resumeAsset.url}
+                download={resumeAsset.original_filename}
+                className="inline-flex items-center gap-2 rounded-full border border-foreground px-6 py-3 text-sm font-semibold transition-colors hover:bg-foreground hover:text-background"
+              >
+                <Download className="size-4" aria-hidden="true" />
+                Download resume (PDF)
               </a>
             </div>
             <p className="flex items-center gap-2 text-sm text-muted-foreground">
