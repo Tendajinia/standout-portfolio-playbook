@@ -129,7 +129,7 @@
   --popover: var(--slate);
   --popover-foreground: var(--cream);
   --primary: var(--clay);
-  --primary-foreground: var(--cream);
+  --primary-foreground: oklch(0.2101 0.0318 264.66);
   --secondary: var(--slate);
   --secondary-foreground: var(--cream);
   --muted: var(--slate);
