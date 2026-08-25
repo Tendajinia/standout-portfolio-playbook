@@ -90,7 +90,7 @@ export function Contact() {
             <a
               href={resumeAsset.url}
               download="Deepshikha-Shah-Resume.pdf"
-              className="mt-10 inline-flex items-center gap-2 rounded-full border border-ink px-6 py-3 text-sm font-semibold transition-colors hover:bg-ink hover:text-cream"
+              className="mt-10 inline-flex items-center gap-2 rounded-full border border-foreground px-6 py-3 text-sm font-semibold transition-colors hover:bg-foreground hover:text-background"
             >
               <Download className="size-4" aria-hidden="true" />
               Download my resume (PDF)
