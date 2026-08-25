@@ -1,5 +1,6 @@
-import { ArrowDownRight, MapPin } from "lucide-react";
+import { ArrowDownRight, Download, MapPin } from "lucide-react";
 import { profile, stats } from "@/data/portfolio";
+import resumeAsset from "@/assets/resume.pdf.asset.json";
 
 export function Hero() {
   return (
