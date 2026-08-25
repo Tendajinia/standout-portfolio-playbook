@@ -2,20 +2,26 @@ import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 
 const contactSchema = z.object({
-  name: z.string().min(1, "Please add your name").max(120),
-  email: z.string().email("Please add a valid email"),
-  message: z.string().min(10, "A little more detail helps").max(4000),
+  name: z.string().trim().min(1, "Please add your name").max(120),
+  email: z.string().trim().email("Please add a valid email").max(255),
+  message: z.string().trim().min(10, "A little more detail helps").max(4000),
 });
 
 export const submitContactMessage = createServerFn({ method: "POST" })
   .inputValidator((data: unknown) => contactSchema.parse(data))
   .handler(async ({ data }) => {
-    console.info("[portfolio:contact]", {
+    const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
+
+    const { error } = await supabaseAdmin.from("contact_leads").insert({
       name: data.name,
       email: data.email,
-      length: data.message.length,
-      at: new Date().toISOString(),
+      message: data.message,
     });
+
+    if (error) {
+      console.error("[portfolio:contact] failed to save lead", error.message);
+      throw new Error("Could not save your message");
+    }
 
     return { ok: true as const };
   });
