@@ -48,11 +48,11 @@ Note: because all three quotes come from one referee, we can later swap two of t
 Each project card includes: title, short description, skills/tags used, and a key outcome or metric where available.
 
 
-### 4. Skills & Certifications
+### 5. Skills & Certifications
 - A compact section listing core skills (R, SQL, Solidity, Tableau, DHIS2, data analytics, communications, procurement, etc.).
 - A curated list of top certifications (MIT, Google Data Analytics, Encode EVM Bootcamp, INSEAD Web3, etc.).
 
-### 5. Contact
+### 6. Contact
 - Email, LinkedIn, phone, and location.
 - A simple contact form (name, email, message).
 - A downloadable resume PDF button.
