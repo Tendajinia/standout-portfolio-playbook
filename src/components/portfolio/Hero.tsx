@@ -52,7 +52,7 @@ export function Hero() {
           </div>
         </div>
 
-        <dl className="mt-16 grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-border bg-border sm:grid-cols-4">
+        <dl className="mt-14 grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-border bg-border sm:grid-cols-4">
           {stats.map((stat) => (
             <div key={stat.label} className="bg-background px-5 py-6">
               <dt className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
