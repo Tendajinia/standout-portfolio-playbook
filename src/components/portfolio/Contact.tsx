@@ -104,6 +104,14 @@ export function Contact() {
             className="rounded-xl border border-border bg-card p-7 shadow-sm"
           >
             <div className="space-y-5">
+              {sent ? (
+                <div
+                  role="status"
+                  className="rounded-lg border border-clay/40 bg-clay/10 p-4 text-sm font-medium"
+                >
+                  Thanks — your message is with me. I usually reply within a couple of days.
+                </div>
+              ) : null}
               <div className="space-y-2">
                 <Label htmlFor="name">Your name</Label>
                 <Input id="name" name="name" required maxLength={120} placeholder="Jane Doe" />
