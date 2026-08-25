@@ -6,6 +6,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { Spinner } from "@/components/portfolio/Loading";
 
 export const Route = createFileRoute("/auth")({
   head: () => ({
@@ -81,8 +82,17 @@ function AuthPage() {
               autoComplete={mode === "signin" ? "current-password" : "new-password"}
             />
           </div>
-          <Button type="submit" disabled={pending} className="w-full">
-            {pending ? "Please wait…" : mode === "signin" ? "Sign in" : "Create account"}
+          <Button type="submit" disabled={pending} aria-busy={pending} className="w-full">
+            {pending ? (
+              <span className="inline-flex items-center gap-2">
+                <Spinner />
+                Please wait…
+              </span>
+            ) : mode === "signin" ? (
+              "Sign in"
+            ) : (
+              "Create account"
+            )}
           </Button>
         </form>
 

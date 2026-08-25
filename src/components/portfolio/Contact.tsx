@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useServerFn } from "@tanstack/react-start";
 import { Download, Linkedin, Mail, Phone, Send } from "lucide-react";
+import { Spinner } from "@/components/portfolio/Loading";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -142,10 +143,18 @@ export function Contact() {
                   placeholder="A little about the role, project, or idea…"
                 />
               </div>
-              <Button type="submit" disabled={pending} className="h-11 w-full gap-2">
-                <Send className="size-4" aria-hidden="true" />
+              <Button
+                type="submit"
+                disabled={pending}
+                aria-busy={pending}
+                className="h-11 w-full gap-2"
+              >
+                {pending ? <Spinner /> : <Send className="size-4" aria-hidden="true" />}
                 {pending ? "Sending…" : "Send message"}
               </Button>
+              <p role="status" aria-live="polite" className="min-h-5 text-xs text-muted-foreground">
+                {pending ? "Sending your message…" : ""}
+              </p>
             </div>
           </form>
         </div>
