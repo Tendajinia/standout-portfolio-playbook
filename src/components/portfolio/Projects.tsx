@@ -2,11 +2,18 @@ import { projects } from "@/data/portfolio";
 
 export function Projects() {
   return (
-    <section id="work" className="border-b border-border bg-secondary/50">
+    <section
+      id="work"
+      aria-labelledby="work-heading"
+      className="border-b border-border bg-secondary/50"
+    >
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
         <div className="max-w-2xl">
           <p className="eyebrow">Selected work</p>
-          <h2 className="mt-4 font-display text-4xl font-extrabold leading-[1.05] sm:text-5xl">
+          <h2
+            id="work-heading"
+            className="mt-4 font-display text-4xl font-extrabold leading-[1.05] sm:text-5xl"
+          >
             Projects that moved something real.
           </h2>
           <p className="mt-5 text-lg leading-relaxed text-muted-foreground">

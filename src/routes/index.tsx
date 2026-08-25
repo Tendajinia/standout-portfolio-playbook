@@ -6,6 +6,7 @@ import { Projects } from "@/components/portfolio/Projects";
 import { Testimonials } from "@/components/portfolio/Testimonials";
 import { Skills } from "@/components/portfolio/Skills";
 import { Contact } from "@/components/portfolio/Contact";
+import { SiteFooter } from "@/components/portfolio/SiteFooter";
 
 const title = "Deepshikha Shah — Data Scientist, Founder & Digital Strategist";
 const description =
@@ -62,6 +63,7 @@ function PortfolioPage() {
         <Skills />
         <Contact />
       </main>
+      <SiteFooter />
     </div>
   );
 }
