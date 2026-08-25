@@ -4,8 +4,9 @@ import { profile } from "@/data/portfolio";
 
 const suggestions = [
   { label: "About", hash: "#about" },
-  { label: "Projects", hash: "#projects" },
+  { label: "Work", hash: "#work" },
   { label: "Testimonials", hash: "#testimonials" },
+  { label: "Skills", hash: "#skills" },
   { label: "Contact", hash: "#contact" },
 ];
 
