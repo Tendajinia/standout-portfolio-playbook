@@ -15,7 +15,6 @@ export function About() {
             </h2>
           </div>
 
-
           <div className="space-y-6 text-lg leading-relaxed text-muted-foreground">
             {aboutParagraphs.map((paragraph) => (
               <p key={paragraph.slice(0, 32)}>{paragraph}</p>
